@@ -1,0 +1,149 @@
+{
+  "dataset_label": "DEMO DATASET METRICS",
+  "total_evaluated": 4280,
+  "overall_accuracy": 99.95,
+  "macro_avg_f1": 99.93,
+  "weighted_avg_f1": 99.95,
+  "classes": [
+    "Benign",
+    "Botnet C2",
+    "DDoS",
+    "DGA",
+    "DNS Tunnel",
+    "Data Exfiltration",
+    "Encrypted Malware",
+    "Reconnaissance"
+  ],
+  "confusion_matrix": [
+    [
+      2000,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      284,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      570,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      285,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      285,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      285,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      285,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      284
+    ]
+  ],
+  "per_class_report": {
+    "Benign": {
+      "precision": 99.95,
+      "recall": 100.0,
+      "f1_score": 99.98,
+      "support": 2000.0
+    },
+    "Botnet C2": {
+      "precision": 100.0,
+      "recall": 99.65,
+      "f1_score": 99.82,
+      "support": 285.0
+    },
+    "DDoS": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1_score": 100.0,
+      "support": 570.0
+    },
+    "DGA": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1_score": 100.0,
+      "support": 285.0
+    },
+    "DNS Tunnel": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1_score": 100.0,
+      "support": 285.0
+    },
+    "Data Exfiltration": {
+      "precision": 100.0,
+      "recall": 100.0,
+      "f1_score": 100.0,
+      "support": 285.0
+    },
+    "Encrypted Malware": {
+      "precision": 99.65,
+      "recall": 100.0,
+      "f1_score": 99.82,
+      "support": 285.0
+    },
+    "Reconnaissance": {
+      "precision": 100.0,
+      "recall": 99.65,
+      "f1_score": 99.82,
+      "support": 285.0
+    }
+  }
+}

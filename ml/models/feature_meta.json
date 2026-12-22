@@ -1,0 +1,71 @@
+{
+  "features": [
+    "packets",
+    "bytes",
+    "duration_ms",
+    "syn_rate",
+    "syn_ack_ratio",
+    "source_ip_entropy",
+    "destination_ip_entropy",
+    "port_entropy",
+    "destination_concentration",
+    "mean_interarrival",
+    "std_interarrival",
+    "periodicity_score",
+    "query_length",
+    "digit_ratio",
+    "ngram_score",
+    "dga_score",
+    "dns_tunnel_score",
+    "fanout_rate",
+    "horizontal_scan_score",
+    "vertical_scan_score",
+    "outbound_inbound_ratio",
+    "exfiltration_score",
+    "packet_size_mean",
+    "packet_size_std",
+    "encrypted_session_anomaly_score"
+  ],
+  "top_features": [
+    {
+      "feature": "encrypted_session_anomaly_score",
+      "importance": 0.1252
+    },
+    {
+      "feature": "syn_ack_ratio",
+      "importance": 0.0913
+    },
+    {
+      "feature": "duration_ms",
+      "importance": 0.0904
+    },
+    {
+      "feature": "bytes",
+      "importance": 0.0719
+    },
+    {
+      "feature": "syn_rate",
+      "importance": 0.0671
+    },
+    {
+      "feature": "query_length",
+      "importance": 0.0633
+    },
+    {
+      "feature": "dns_tunnel_score",
+      "importance": 0.0491
+    },
+    {
+      "feature": "destination_concentration",
+      "importance": 0.0475
+    },
+    {
+      "feature": "packets",
+      "importance": 0.0437
+    },
+    {
+      "feature": "source_ip_entropy",
+      "importance": 0.0426
+    }
+  ]
+}
